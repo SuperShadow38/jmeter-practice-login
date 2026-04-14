@@ -1,0 +1,486 @@
+2026-04-13 20:10:57,108 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-04-13 20:10:57,121 INFO o.a.j.JMeter: Loading user properties from: C:\Users\fabio\Documents\JMeter\apache-jmeter-5.6.3\bin\user.properties
+2026-04-13 20:10:57,121 INFO o.a.j.JMeter: Loading system properties from: C:\Users\fabio\Documents\JMeter\apache-jmeter-5.6.3\bin\system.properties
+2026-04-13 20:10:57,126 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-04-13 20:10:57,126 INFO o.a.j.JMeter: Version 5.6.3
+2026-04-13 20:10:57,126 INFO o.a.j.JMeter: java.version=21.0.9
+2026-04-13 20:10:57,126 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2026-04-13 20:10:57,126 INFO o.a.j.JMeter: os.name=Windows 11
+2026-04-13 20:10:57,127 INFO o.a.j.JMeter: os.arch=amd64
+2026-04-13 20:10:57,127 INFO o.a.j.JMeter: os.version=10.0
+2026-04-13 20:10:57,127 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-04-13 20:10:57,127 INFO o.a.j.JMeter: java.awt.headless=true
+2026-04-13 20:10:57,127 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-04-13 20:10:57,127 INFO o.a.j.JMeter: Available Processors =16
+2026-04-13 20:10:57,134 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-04-13 20:10:57,134 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-04-13 20:10:57,134 INFO o.a.j.JMeter: JMeterHome=C:\Users\fabio\Documents\JMeter\apache-jmeter-5.6.3
+2026-04-13 20:10:57,134 INFO o.a.j.JMeter: user.dir  =C:\Users\fabio\Documents\Reto técnico NTT DATA\JMeter_NTT_DATA_Reto_Tecnico
+2026-04-13 20:10:57,134 INFO o.a.j.JMeter: PWD       =C:\Users\fabio\Documents\Reto técnico NTT DATA\JMeter_NTT_DATA_Reto_Tecnico
+2026-04-13 20:10:57,136 INFO o.a.j.JMeter: IP: 192.168.100.55 Name: DESKTOP-3RT40ND FullName: DESKTOP-3RT40ND
+2026-04-13 20:10:57,146 INFO o.a.j.s.FileServer: Default base='C:\Users\fabio\Documents\Reto técnico NTT DATA\JMeter_NTT_DATA_Reto_Tecnico'
+2026-04-13 20:10:57,147 INFO o.a.j.s.FileServer: Set new base='C:\Users\fabio\Documents\Reto técnico NTT DATA\JMeter_NTT_DATA_Reto_Tecnico'
+2026-04-13 20:10:57,275 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-04-13 20:10:57,301 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-04-13 20:10:57,303 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-04-13 20:10:57,306 INFO o.a.j.s.SaveService: Loading file: login_20tps_test_plan.jmx
+2026-04-13 20:10:57,359 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-04-13 20:10:57,359 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-04-13 20:10:57,359 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-04-13 20:10:57,359 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-04-13 20:10:57,359 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-04-13 20:10:57,359 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-04-13 20:10:57,369 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-04-13 20:10:57,383 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-04-13 20:10:57,383 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-04-13 20:10:57,383 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-04-13 20:10:57,387 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-04-13 20:10:57,387 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-04-13 20:10:57,443 INFO o.a.j.JMeter: Running test (1776129057443)
+2026-04-13 20:10:57,455 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Login Load Thread Group
+2026-04-13 20:10:57,455 INFO o.a.j.e.StandardJMeterEngine: Starting 200 threads for group Login Load Thread Group.
+2026-04-13 20:10:57,455 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-04-13 20:10:57,456 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=200 ramp-up=30 delayedStart=false
+2026-04-13 20:10:57,527 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-04-13 20:10:57,527 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-04-13 20:10:57,569 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-1
+2026-04-13 20:10:57,572 INFO o.a.j.s.FileServer: Stored: login_users.csv
+2026-04-13 20:10:57,620 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = DESKTOP-3RT40ND
+2026-04-13 20:10:57,627 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-04-13 20:10:57,629 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-04-13 20:10:57,629 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-04-13 20:10:57,629 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-04-13 20:10:57,629 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-04-13 20:10:57,716 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-2
+2026-04-13 20:10:57,732 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2026-04-13 20:10:57,737 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2026-04-13 20:10:57,737 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2026-04-13 20:10:57,866 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-3
+2026-04-13 20:10:57,866 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2026-04-13 20:10:57,868 INFO o.a.j.u.SSLManager: KeyStore created OK
+2026-04-13 20:10:57,868 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2026-04-13 20:10:58,017 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-4
+2026-04-13 20:10:58,166 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-5
+2026-04-13 20:10:58,316 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-6
+2026-04-13 20:10:58,465 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-7
+2026-04-13 20:10:58,614 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-8
+2026-04-13 20:10:58,765 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-9
+2026-04-13 20:10:58,912 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-10
+2026-04-13 20:10:59,064 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-11
+2026-04-13 20:10:59,212 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-12
+2026-04-13 20:10:59,363 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-13
+2026-04-13 20:10:59,513 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-14
+2026-04-13 20:10:59,663 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-15
+2026-04-13 20:10:59,809 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-16
+2026-04-13 20:10:59,961 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-17
+2026-04-13 20:11:00,003 INFO o.a.j.r.Summariser: summary +     35 in 00:00:03 =   13.7/s Avg:   424 Min:   327 Max:   764 Err:     0 (0.00%) Active: 17 Started: 17 Finished: 0
+2026-04-13 20:11:00,110 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-18
+2026-04-13 20:11:00,259 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-19
+2026-04-13 20:11:00,409 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-20
+2026-04-13 20:11:00,559 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-21
+2026-04-13 20:11:00,708 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-22
+2026-04-13 20:11:00,858 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-23
+2026-04-13 20:11:01,007 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-24
+2026-04-13 20:11:01,158 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-25
+2026-04-13 20:11:01,306 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-26
+2026-04-13 20:11:01,457 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-27
+2026-04-13 20:11:01,607 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-28
+2026-04-13 20:11:01,756 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-29
+2026-04-13 20:11:01,906 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-30
+2026-04-13 20:11:02,054 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-31
+2026-04-13 20:11:02,204 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-32
+2026-04-13 20:11:02,356 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-33
+2026-04-13 20:11:02,505 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-34
+2026-04-13 20:11:02,654 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-35
+2026-04-13 20:11:02,805 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-36
+2026-04-13 20:11:02,954 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-37
+2026-04-13 20:11:03,104 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-38
+2026-04-13 20:11:03,252 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-39
+2026-04-13 20:11:03,402 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-40
+2026-04-13 20:11:03,553 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-41
+2026-04-13 20:11:03,702 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-42
+2026-04-13 20:11:03,852 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-43
+2026-04-13 20:11:04,000 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-44
+2026-04-13 20:11:04,149 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-45
+2026-04-13 20:11:04,300 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-46
+2026-04-13 20:11:04,449 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-47
+2026-04-13 20:11:04,599 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-48
+2026-04-13 20:11:04,749 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-49
+2026-04-13 20:11:04,899 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-50
+2026-04-13 20:11:05,048 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-51
+2026-04-13 20:11:05,199 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-52
+2026-04-13 20:11:05,349 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-53
+2026-04-13 20:11:05,498 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-54
+2026-04-13 20:11:05,647 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-55
+2026-04-13 20:11:05,796 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-56
+2026-04-13 20:11:05,947 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-57
+2026-04-13 20:11:06,096 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-58
+2026-04-13 20:11:06,247 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-59
+2026-04-13 20:11:06,397 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-60
+2026-04-13 20:11:06,545 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-61
+2026-04-13 20:11:06,696 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-62
+2026-04-13 20:11:06,845 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-63
+2026-04-13 20:11:06,994 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-64
+2026-04-13 20:11:07,143 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-65
+2026-04-13 20:11:07,294 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-66
+2026-04-13 20:11:07,442 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-67
+2026-04-13 20:11:07,594 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-68
+2026-04-13 20:11:07,743 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-69
+2026-04-13 20:11:07,891 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-70
+2026-04-13 20:11:08,041 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-71
+2026-04-13 20:11:08,192 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-72
+2026-04-13 20:11:08,342 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-73
+2026-04-13 20:11:08,492 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-74
+2026-04-13 20:11:08,643 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-75
+2026-04-13 20:11:08,792 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-76
+2026-04-13 20:11:08,939 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-77
+2026-04-13 20:11:09,090 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-78
+2026-04-13 20:11:09,241 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-79
+2026-04-13 20:11:09,390 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-80
+2026-04-13 20:11:09,539 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-81
+2026-04-13 20:11:09,690 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-82
+2026-04-13 20:11:09,838 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-83
+2026-04-13 20:11:09,988 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-84
+2026-04-13 20:11:10,138 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-85
+2026-04-13 20:11:10,288 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-86
+2026-04-13 20:11:10,437 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-87
+2026-04-13 20:11:10,587 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-88
+2026-04-13 20:11:10,738 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-89
+2026-04-13 20:11:10,887 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-90
+2026-04-13 20:11:11,037 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-91
+2026-04-13 20:11:11,186 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-92
+2026-04-13 20:11:11,336 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-93
+2026-04-13 20:11:11,486 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-94
+2026-04-13 20:11:11,635 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-95
+2026-04-13 20:11:11,786 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-96
+2026-04-13 20:11:11,934 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-97
+2026-04-13 20:11:12,086 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-98
+2026-04-13 20:11:12,235 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-99
+2026-04-13 20:11:12,384 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-100
+2026-04-13 20:11:12,535 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-101
+2026-04-13 20:11:12,694 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-102
+2026-04-13 20:11:12,849 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-103
+2026-04-13 20:11:12,989 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-104
+2026-04-13 20:11:13,145 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-105
+2026-04-13 20:11:13,284 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-106
+2026-04-13 20:11:13,439 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-107
+2026-04-13 20:11:13,596 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-108
+2026-04-13 20:11:13,735 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-109
+2026-04-13 20:11:13,891 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-110
+2026-04-13 20:11:14,044 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-111
+2026-04-13 20:11:14,183 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-112
+2026-04-13 20:11:14,335 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-113
+2026-04-13 20:11:14,489 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-114
+2026-04-13 20:11:14,645 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-115
+2026-04-13 20:11:14,785 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-116
+2026-04-13 20:11:14,942 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-117
+2026-04-13 20:11:15,081 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-118
+2026-04-13 20:11:15,234 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-119
+2026-04-13 20:11:15,389 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-120
+2026-04-13 20:11:15,530 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-121
+2026-04-13 20:11:15,685 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-122
+2026-04-13 20:11:15,839 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-123
+2026-04-13 20:11:15,980 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-124
+2026-04-13 20:11:16,135 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-125
+2026-04-13 20:11:16,289 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-126
+2026-04-13 20:11:16,429 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-127
+2026-04-13 20:11:16,587 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-128
+2026-04-13 20:11:16,724 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-129
+2026-04-13 20:11:16,872 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-130
+2026-04-13 20:11:17,023 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-131
+2026-04-13 20:11:17,173 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-132
+2026-04-13 20:11:17,321 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-133
+2026-04-13 20:11:17,471 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-134
+2026-04-13 20:11:17,622 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-135
+2026-04-13 20:11:17,771 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-136
+2026-04-13 20:11:17,921 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-137
+2026-04-13 20:11:18,070 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-138
+2026-04-13 20:11:18,220 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-139
+2026-04-13 20:11:18,369 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-140
+2026-04-13 20:11:18,519 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-141
+2026-04-13 20:11:18,670 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-142
+2026-04-13 20:11:18,818 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-143
+2026-04-13 20:11:18,967 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-144
+2026-04-13 20:11:19,118 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-145
+2026-04-13 20:11:19,267 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-146
+2026-04-13 20:11:19,417 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-147
+2026-04-13 20:11:19,567 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-148
+2026-04-13 20:11:19,715 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-149
+2026-04-13 20:11:19,866 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-150
+2026-04-13 20:11:20,015 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-151
+2026-04-13 20:11:20,165 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-152
+2026-04-13 20:11:20,314 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-153
+2026-04-13 20:11:20,463 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-154
+2026-04-13 20:11:20,613 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-155
+2026-04-13 20:11:20,761 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-156
+2026-04-13 20:11:20,911 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-157
+2026-04-13 20:11:21,060 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-158
+2026-04-13 20:11:21,211 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-159
+2026-04-13 20:11:21,361 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-160
+2026-04-13 20:11:21,510 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-161
+2026-04-13 20:11:21,660 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-162
+2026-04-13 20:11:21,810 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-163
+2026-04-13 20:11:21,958 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-164
+2026-04-13 20:11:22,108 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-165
+2026-04-13 20:11:22,259 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-166
+2026-04-13 20:11:22,409 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-167
+2026-04-13 20:11:22,558 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-168
+2026-04-13 20:11:22,706 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-169
+2026-04-13 20:11:22,857 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-170
+2026-04-13 20:11:23,007 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-171
+2026-04-13 20:11:23,155 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-172
+2026-04-13 20:11:23,306 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-173
+2026-04-13 20:11:23,456 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-174
+2026-04-13 20:11:23,606 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-175
+2026-04-13 20:11:23,755 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-176
+2026-04-13 20:11:23,905 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-177
+2026-04-13 20:11:24,054 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-178
+2026-04-13 20:11:24,205 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-179
+2026-04-13 20:11:24,354 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-180
+2026-04-13 20:11:24,505 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-181
+2026-04-13 20:11:24,655 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-182
+2026-04-13 20:11:24,803 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-183
+2026-04-13 20:11:24,953 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-184
+2026-04-13 20:11:25,103 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-185
+2026-04-13 20:11:25,253 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-186
+2026-04-13 20:11:25,401 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-187
+2026-04-13 20:11:25,553 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-188
+2026-04-13 20:11:25,703 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-189
+2026-04-13 20:11:25,851 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-190
+2026-04-13 20:11:26,002 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-191
+2026-04-13 20:11:26,150 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-192
+2026-04-13 20:11:26,301 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-193
+2026-04-13 20:11:26,451 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-194
+2026-04-13 20:11:26,599 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-195
+2026-04-13 20:11:26,750 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-196
+2026-04-13 20:11:26,899 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-197
+2026-04-13 20:11:27,050 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-198
+2026-04-13 20:11:27,200 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-199
+2026-04-13 20:11:27,349 INFO o.a.j.t.JMeterThread: Thread started: Login Load Thread Group 1-200
+2026-04-13 20:11:30,038 INFO o.a.j.r.Summariser: summary +    764 in 00:00:30 =   25.4/s Avg:   385 Min:   324 Max:  1098 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-04-13 20:11:30,039 INFO o.a.j.r.Summariser: summary =    799 in 00:00:33 =   24.5/s Avg:   387 Min:   324 Max:  1098 Err:     0 (0.00%)
+2026-04-13 20:12:00,064 INFO o.a.j.r.Summariser: summary +    600 in 00:00:30 =   20.0/s Avg:   355 Min:   324 Max:   688 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-04-13 20:12:00,064 INFO o.a.j.r.Summariser: summary =   1399 in 00:01:03 =   22.3/s Avg:   373 Min:   324 Max:  1098 Err:     0 (0.00%)
+2026-04-13 20:12:30,021 INFO o.a.j.r.Summariser: summary +    599 in 00:00:30 =   20.0/s Avg:   400 Min:   325 Max:  1377 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-04-13 20:12:30,022 INFO o.a.j.r.Summariser: summary =   1998 in 00:01:33 =   21.6/s Avg:   381 Min:   324 Max:  1377 Err:     0 (0.00%)
+2026-04-13 20:13:00,036 INFO o.a.j.r.Summariser: summary +    601 in 00:00:30 =   20.0/s Avg:   363 Min:   323 Max:   751 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-04-13 20:13:00,036 INFO o.a.j.r.Summariser: summary =   2599 in 00:02:03 =   21.2/s Avg:   377 Min:   323 Max:  1377 Err:     0 (0.00%)
+2026-04-13 20:13:30,197 INFO o.a.j.r.Summariser: summary +    600 in 00:00:30 =   19.9/s Avg:   388 Min:   325 Max:  1063 Err:     0 (0.00%) Active: 200 Started: 200 Finished: 0
+2026-04-13 20:13:30,197 INFO o.a.j.r.Summariser: summary =   3199 in 00:02:33 =   20.9/s Avg:   379 Min:   323 Max:  1377 Err:     0 (0.00%)
+2026-04-13 20:13:47,872 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-46
+2026-04-13 20:13:47,906 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-25
+2026-04-13 20:13:47,992 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-62
+2026-04-13 20:13:48,065 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-151
+2026-04-13 20:13:48,096 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-84
+2026-04-13 20:13:48,186 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-113
+2026-04-13 20:13:48,338 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-152
+2026-04-13 20:13:48,419 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-63
+2026-04-13 20:13:48,458 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-114
+2026-04-13 20:13:48,458 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-85
+2026-04-13 20:13:48,469 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-153
+2026-04-13 20:13:48,646 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-47
+2026-04-13 20:13:48,669 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-154
+2026-04-13 20:13:48,698 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-115
+2026-04-13 20:13:48,815 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-86
+2026-04-13 20:13:48,877 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-155
+2026-04-13 20:13:48,878 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-64
+2026-04-13 20:13:48,905 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-35
+2026-04-13 20:13:49,034 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-116
+2026-04-13 20:13:49,065 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-156
+2026-04-13 20:13:49,123 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-26
+2026-04-13 20:13:49,202 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-2
+2026-04-13 20:13:49,206 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-3
+2026-04-13 20:13:49,212 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-87
+2026-04-13 20:13:49,215 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-1
+2026-04-13 20:13:49,223 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-48
+2026-04-13 20:13:49,263 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-117
+2026-04-13 20:13:49,266 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-19
+2026-04-13 20:13:49,414 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-10
+2026-04-13 20:13:49,428 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-65
+2026-04-13 20:13:49,474 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-158
+2026-04-13 20:13:49,501 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-118
+2026-04-13 20:13:49,539 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-14
+2026-04-13 20:13:49,676 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-159
+2026-04-13 20:13:49,697 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-88
+2026-04-13 20:13:49,722 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-36
+2026-04-13 20:13:49,770 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-7
+2026-04-13 20:13:49,798 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-66
+2026-04-13 20:13:49,804 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-119
+2026-04-13 20:13:49,834 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-49
+2026-04-13 20:13:49,907 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-89
+2026-04-13 20:13:50,043 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-120
+2026-04-13 20:13:50,089 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-161
+2026-04-13 20:13:50,257 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-27
+2026-04-13 20:13:50,263 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-4
+2026-04-13 20:13:50,264 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-67
+2026-04-13 20:13:50,276 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-90
+2026-04-13 20:13:50,302 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-121
+2026-04-13 20:13:50,310 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-50
+2026-04-13 20:13:50,459 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-163
+2026-04-13 20:13:50,574 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-37
+2026-04-13 20:13:50,586 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-20
+2026-04-13 20:13:50,604 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-122
+2026-04-13 20:13:50,627 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-91
+2026-04-13 20:13:50,704 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-164
+2026-04-13 20:13:50,705 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-68
+2026-04-13 20:13:50,852 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-123
+2026-04-13 20:13:50,875 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-165
+2026-04-13 20:13:51,086 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-166
+2026-04-13 20:13:51,088 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-124
+2026-04-13 20:13:51,153 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-51
+2026-04-13 20:13:51,269 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-167
+2026-04-13 20:13:51,270 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-38
+2026-04-13 20:13:51,288 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-93
+2026-04-13 20:13:51,322 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-69
+2026-04-13 20:13:51,405 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-92
+2026-04-13 20:13:51,448 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-125
+2026-04-13 20:13:51,476 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-168
+2026-04-13 20:13:51,507 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-28
+2026-04-13 20:13:51,644 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-70
+2026-04-13 20:13:51,646 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-52
+2026-04-13 20:13:51,646 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-94
+2026-04-13 20:13:51,657 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-126
+2026-04-13 20:13:51,684 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-169
+2026-04-13 20:13:51,871 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-170
+2026-04-13 20:13:51,881 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-127
+2026-04-13 20:13:52,058 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-15
+2026-04-13 20:13:52,060 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-95
+2026-04-13 20:13:52,081 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-171
+2026-04-13 20:13:52,190 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-128
+2026-04-13 20:13:52,200 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-71
+2026-04-13 20:13:52,211 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-21
+2026-04-13 20:13:52,221 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-39
+2026-04-13 20:13:52,228 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-11
+2026-04-13 20:13:52,273 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-172
+2026-04-13 20:13:52,411 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-96
+2026-04-13 20:13:52,421 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-53
+2026-04-13 20:13:52,426 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-129
+2026-04-13 20:13:52,644 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-173
+2026-04-13 20:13:52,650 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-29
+2026-04-13 20:13:52,661 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-72
+2026-04-13 20:13:52,676 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-174
+2026-04-13 20:13:52,702 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-97
+2026-04-13 20:13:52,702 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-130
+2026-04-13 20:13:52,854 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-175
+2026-04-13 20:13:52,987 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-131
+2026-04-13 20:13:53,004 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-40
+2026-04-13 20:13:53,053 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-54
+2026-04-13 20:13:53,074 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-176
+2026-04-13 20:13:53,116 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-98
+2026-04-13 20:13:53,124 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-73
+2026-04-13 20:13:53,238 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-132
+2026-04-13 20:13:53,259 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-177
+2026-04-13 20:13:53,452 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-99
+2026-04-13 20:13:53,489 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-8
+2026-04-13 20:13:53,489 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-178
+2026-04-13 20:13:53,500 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-133
+2026-04-13 20:13:53,504 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-74
+2026-04-13 20:13:53,506 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-5
+2026-04-13 20:13:53,507 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-30
+2026-04-13 20:13:53,511 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-22
+2026-04-13 20:13:53,659 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-179
+2026-04-13 20:13:53,678 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-16
+2026-04-13 20:13:53,723 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-55
+2026-04-13 20:13:53,798 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-134
+2026-04-13 20:13:53,819 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-100
+2026-04-13 20:13:53,831 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-41
+2026-04-13 20:13:53,916 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-180
+2026-04-13 20:13:54,039 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-75
+2026-04-13 20:13:54,065 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-181
+2026-04-13 20:13:54,095 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-135
+2026-04-13 20:13:54,109 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-101
+2026-04-13 20:13:54,276 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-182
+2026-04-13 20:13:54,283 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-136
+2026-04-13 20:13:54,411 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-56
+2026-04-13 20:13:54,465 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-183
+2026-04-13 20:13:54,489 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-76
+2026-04-13 20:13:54,589 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-102
+2026-04-13 20:13:54,598 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-137
+2026-04-13 20:13:54,683 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-184
+2026-04-13 20:13:54,824 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-31
+2026-04-13 20:13:54,830 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-42
+2026-04-13 20:13:54,840 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-138
+2026-04-13 20:13:54,856 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-103
+2026-04-13 20:13:54,880 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-185
+2026-04-13 20:13:54,903 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-57
+2026-04-13 20:13:55,059 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-77
+2026-04-13 20:13:55,062 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-186
+2026-04-13 20:13:55,072 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-139
+2026-04-13 20:13:55,261 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-187
+2026-04-13 20:13:55,262 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-104
+2026-04-13 20:13:55,390 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-140
+2026-04-13 20:13:55,420 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-23
+2026-04-13 20:13:55,463 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-188
+2026-04-13 20:13:55,488 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-12
+2026-04-13 20:13:55,542 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-78
+2026-04-13 20:13:55,545 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-17
+2026-04-13 20:13:55,555 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-58
+2026-04-13 20:13:55,562 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-43
+2026-04-13 20:13:55,618 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-105
+2026-04-13 20:13:55,663 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-189
+2026-04-13 20:13:55,846 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-141
+2026-04-13 20:13:55,863 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-190
+2026-04-13 20:13:55,885 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-106
+2026-04-13 20:13:55,886 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-142
+2026-04-13 20:13:55,893 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-79
+2026-04-13 20:13:55,980 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-32
+2026-04-13 20:13:56,062 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-191
+2026-04-13 20:13:56,112 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-59
+2026-04-13 20:13:56,195 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-143
+2026-04-13 20:13:56,273 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-192
+2026-04-13 20:13:56,294 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-107
+2026-04-13 20:13:56,431 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-144
+2026-04-13 20:13:56,447 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-80
+2026-04-13 20:13:56,462 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-193
+2026-04-13 20:13:56,570 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-44
+2026-04-13 20:13:56,659 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-108
+2026-04-13 20:13:56,659 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-194
+2026-04-13 20:13:56,673 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-145
+2026-04-13 20:13:56,700 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-60
+2026-04-13 20:13:56,726 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-24
+2026-04-13 20:13:56,860 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-195
+2026-04-13 20:13:56,937 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-81
+2026-04-13 20:13:56,974 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-146
+2026-04-13 20:13:56,997 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-109
+2026-04-13 20:13:57,061 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-196
+2026-04-13 20:13:57,207 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-33
+2026-04-13 20:13:57,230 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-9
+2026-04-13 20:13:57,232 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-147
+2026-04-13 20:13:57,256 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-45
+2026-04-13 20:13:57,265 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-197
+2026-04-13 20:13:57,388 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-110
+2026-04-13 20:13:57,394 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-6
+2026-04-13 20:13:57,409 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-61
+2026-04-13 20:13:57,412 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-82
+2026-04-13 20:13:57,422 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-198
+2026-04-13 20:13:57,488 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-148
+2026-04-13 20:13:57,597 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-199
+2026-04-13 20:13:57,597 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-199
+2026-04-13 20:13:57,661 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-111
+2026-04-13 20:13:57,661 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-111
+2026-04-13 20:13:57,680 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-149
+2026-04-13 20:13:57,680 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-149
+2026-04-13 20:13:57,719 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-200
+2026-04-13 20:13:57,720 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-200
+2026-04-13 20:13:57,721 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-83
+2026-04-13 20:13:57,721 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-83
+2026-04-13 20:13:57,822 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-34
+2026-04-13 20:13:57,822 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-162
+2026-04-13 20:13:57,822 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-162
+2026-04-13 20:13:57,822 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-34
+2026-04-13 20:13:57,828 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-13
+2026-04-13 20:13:57,828 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-13
+2026-04-13 20:13:57,829 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-18
+2026-04-13 20:13:57,830 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-18
+2026-04-13 20:13:57,837 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-150
+2026-04-13 20:13:57,837 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-150
+2026-04-13 20:13:57,847 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-112
+2026-04-13 20:13:57,848 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-112
+2026-04-13 20:13:57,886 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-157
+2026-04-13 20:13:57,886 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-157
+2026-04-13 20:13:57,887 INFO o.a.j.t.JMeterThread: Stopping because end time detected by thread: Login Load Thread Group 1-160
+2026-04-13 20:13:57,887 INFO o.a.j.t.JMeterThread: Thread finished: Login Load Thread Group 1-160
+2026-04-13 20:13:57,887 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-04-13 20:13:57,887 INFO o.a.j.s.FileServer: Close: login_users.csv
+2026-04-13 20:13:57,887 INFO o.a.j.r.Summariser: summary +    559 in 00:00:28 =   20.2/s Avg:   375 Min:   336 Max:   632 Err:     0 (0.00%) Active: 0 Started: 200 Finished: 200
+2026-04-13 20:13:57,888 INFO o.a.j.r.Summariser: summary =   3758 in 00:03:00 =   20.8/s Avg:   378 Min:   323 Max:  1377 Err:     0 (0.00%)

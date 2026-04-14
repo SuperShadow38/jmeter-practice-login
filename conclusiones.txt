@@ -1,0 +1,34 @@
+Hallazgos y conclusiones de la validacion ejecutada el 13 de abril de 2026
+
+1. Se construyo un plan JMeter para el endpoint `POST https://fakestoreapi.com/auth/login` con usuarios parametrizados desde `login_users.csv`.
+
+2. El plan incluye validaciones funcionales y no funcionales:
+   - respuesta HTTP exitosa `20x`
+   - presencia de `token` en el body
+   - tiempo maximo permitido de `1500 ms`
+
+3. En la validacion de humo ejecutada localmente con `JMeter 5.6.3`, el servicio respondio funcionalmente de forma correcta:
+   - codigo HTTP observado: `201 Created`
+   - la asercion de contenido no evidencio fallo funcional de autenticacion
+
+4. El principal hallazgo es de rendimiento:
+   - muestras analizadas: `5`
+   - tiempo promedio: `8431.2 ms`
+   - tiempo minimo: `8046 ms`
+   - tiempo maximo: `8756 ms`
+   - muestras fuera del umbral de `1500 ms`: `5 de 5`
+
+5. La tasa de error observada en la corrida de validacion fue `100%`, pero corresponde al incumplimiento del tiempo objetivo definido en la prueba. No se observo un fallo HTTP del endpoint en esas muestras.
+
+6. Con una latencia cercana a `8.4 s`, para sostener `20 TPS` se requiere un nivel de concurrencia aproximado de `169` solicitudes activas (`20 x 8.4312`). Por ese motivo el plan se dejo con `200` hilos por defecto para no subdimensionar la carga.
+
+7. Conclusion:
+   - el endpoint validado no cumple el SLA solicitado de `1.5 s` bajo la muestra ejecutada el `13 de abril de 2026`
+   - la meta de error menor al `3%` tampoco se cumple mientras todas las muestras excedan el tiempo maximo permitido
+   - el plan `.jmx` queda preparado para reproducir la prueba y generar evidencia adicional en formato `JTL` y reporte HTML
+
+8. Recomendaciones:
+   - ejecutar una corrida completa de al menos `180 s` y conservar `results.jtl` junto con el dashboard HTML
+   - revisar latencia de red, handshake TLS, DNS y posible limitacion del endpoint publico antes de tomar el resultado como definitivo
+   - repetir la prueba desde una red o entorno mas cercano al servicio para separar problemas de aplicacion de problemas de conectividad externa
+   - complementar con monitoreo de infraestructura si se tiene acceso al backend real
